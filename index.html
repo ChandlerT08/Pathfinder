@@ -8,6 +8,7 @@
 </head>
 <body>
     <h1>Pathfinder</h1>
+    <button id="reset">Reset</button>
     <div id="display">
         <div id="grid"></div>
         <div id="ui">
@@ -27,21 +28,21 @@
 
             <!-- start x -->
             <label for="startPosX">start x position:</label>
-            <input id="startPosX" type="number" step="1" value=0>
+            <input id="startPosX" type="number" step="1" value=0 min="0">
 
             <!-- start y -->
             <label for="startPosY">start y position:</label>
-            <input id="startPosY" type="number" step="1" value=0>
+            <input id="startPosY" type="number" step="1" value=0 min="0">
 
             <br>
 
             <!-- goal x -->
             <label for="goalPosX">goal x position:</label>
-            <input id="goalPosX" type="number" step="1" value=9>
+            <input id="goalPosX" type="number" step="1" value=9 min="0">
 
             <!-- goal y -->
-            <label for="goalPosY">Length of grid:</label>
-            <input id="goalPosY" type="number" step="1" value=9>
+            <label for="goalPosY">goal y position:</label>
+            <input id="goalPosY" type="number" step="1" value=9 min="0">
         </div>
     </div>
     
